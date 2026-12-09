@@ -1,20 +1,20 @@
 {
-  "name": "claudify",
-  "package": "claudify",
-  "version": "1.0.0",
-  "title": "مكتبة claudify — مكتبة claudify للغة APL للغة APL",
-  "description": "مكتبة claudify للغة APL. كلمات عربية للغة APL تلف حزمة claudify.",
-  "entry": "claudify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "claudify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "claudify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-claudify"
+ "name": "claudify",
+ "package": "claudify",
+ "version": "1.0.0",
+ "title": "مكتبة claudify للغة APL",
+ "description": "مكتبة claudify للغة APL. كلمات عربية للغة APL تلف حزمة claudify.",
+ "entry": "claudify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "claudify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "claudify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-claudify"
 }
